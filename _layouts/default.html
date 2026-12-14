@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="topnav">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+    <nav>
+      <a href="{{ '/#news' | relative_url }}">News</a>
+      <a href="{{ '/#publications' | relative_url }}">Publications</a>
+      <a href="{{ '/#awards' | relative_url }}">Awards</a>
+      <a href="{{ '/#talks' | relative_url }}">Talks</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</footer>
+</body>
+</html>

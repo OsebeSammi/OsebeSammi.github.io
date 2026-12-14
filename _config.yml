@@ -1,0 +1,18 @@
+# Site settings. Edit these and push; GitHub Pages rebuilds the site automatically.
+title: Sam Osebe
+description: PhD candidate in Computer Science at UMass Amherst
+author:
+  name: Sam Osebe
+  email: sosebe@umass.edu
+  photo: /assets/img/profile.jpg   # Replace this file with your own photo (square works best)
+  affiliation: Manning College of Information and Computer Sciences, UMass Amherst
+  linkedin: https://www.linkedin.com/in/mogaka-osebe-sam-2208b07a
+  scholar: https://scholar.google.com/citations?user=H7h6PqYAAAAJ&hl=en
+
+# If the repo is named <username>.github.io, leave baseurl empty.
+# If it is a project repo (e.g. "website"), set baseurl: "/website".
+baseurl: ""
+url: ""
+
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock]

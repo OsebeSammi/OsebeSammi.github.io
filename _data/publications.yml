@@ -2,7 +2,7 @@
 # author lists; those end in "et al.". Add "link:" or "pdf:" to show links.
 # "S Osebe" is bolded automatically.
 - title: Scaling Parameter-Efficient Fine-Tuning Methods Under Disparate Domain Adaptation Settings
-  authors: S Osebe, et al.
+  authors: S Osebe, J Taneja
   venue: Transactions on Machine Learning Research (under review)
   year: 2026
 - title: "AutoSUIT Bench: Automated Security Unit Test Benchmark for LLM Coding"

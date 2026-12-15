@@ -1,13 +1,13 @@
 # Newest first, from Google Scholar (exported 2026-12-14). Scholar truncates long
 # author lists; those end in "et al.". Add "link:" or "pdf:" to show links.
 # "S Osebe" is bolded automatically.
-- title: "AutoSUIT Bench: Automated Security Unit Test Benchmark for LLM Coding"
-  authors: S Osebe, F Yang, J Li, Y Gu, Y Wang, S Krishna, KW Chang, A Galstyan, et al.
-  venue: "Findings of the Association for Computational Linguistics: ACL 2026, 34759-34783"
-  year: 2026
 - title: Scaling Parameter-Efficient Fine-Tuning Methods Under Disparate Domain Adaptation Settings
   authors: S Osebe, et al.
   venue: Transactions on Machine Learning Research (under review)
+  year: 2026
+- title: "AutoSUIT Bench: Automated Security Unit Test Benchmark for LLM Coding"
+  authors: S Osebe, F Yang, J Li, Y Gu, Y Wang, S Krishna, KW Chang, A Galstyan, et al.
+  venue: "Findings of the Association for Computational Linguistics: ACL 2026, 34759-34783"
   year: 2026
 - title: Towards Multi-Modal Co-Reference Resolution in Conversational Shopping Agents
   authors: S Osebe, P Wanigasekara, T Gueudre, T Tran, R Sharma, F Yang, Q Hu, et al.
